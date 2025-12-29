@@ -1,0 +1,11 @@
+com\aprovadosapp\backend\service\StudentService.class
+com\aprovadosapp\backend\service\AprovadoService.class
+com\aprovadosapp\backend\config\AppConfig.class
+com\aprovadosapp\backend\dto\StudentDTO.class
+com\aprovadosapp\backend\AprovadosAppBackendApplication.class
+com\aprovadosapp\backend\repository\StudentRepository.class
+com\aprovadosapp\backend\controller\StudentController.class
+com\aprovadosapp\backend\repository\AprovadoRepository.class
+com\aprovadosapp\backend\controller\AprovadoController.class
+com\aprovadosapp\backend\model\Aprovado.class
+com\aprovadosapp\backend\model\Student.class

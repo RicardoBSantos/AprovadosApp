@@ -1,0 +1,11 @@
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\AprovadosAppBackendApplication.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\config\AppConfig.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\controller\AprovadoController.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\controller\StudentController.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\dto\StudentDTO.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\model\Aprovado.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\model\Student.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\repository\AprovadoRepository.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\repository\StudentRepository.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\service\AprovadoService.java
+C:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\src\main\java\com\aprovadosapp\backend\service\StudentService.java
