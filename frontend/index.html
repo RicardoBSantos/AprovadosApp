@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>apovadosApp</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-content">
+        <h1>apovadosApp</h1>
+        <p>Cadastro de aprovados em concursos públicos</p>
+      </div>
+    </header>
+    <main class="main">
+      <section class="card">
+        <h2>Formulário de Cadastro</h2>
+        <form id="aprovadoForm" class="form">
+          <div class="grid">
+            <div class="field">
+              <label for="nome">Nome</label>
+              <input id="nome" name="nome" type="text" placeholder="Digite seu nome completo" required>
+            </div>
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" placeholder="seuemail@exemplo.com" required>
+            </div>
+            <div class="field">
+              <label for="telefone">Telefone</label>
+              <input id="telefone" name="telefone" type="text" placeholder="(99) 99999-9999" required>
+            </div>
+            <div class="field field-full">
+              <label for="concursosAprovados">Concursos aprovados</label>
+              <textarea id="concursosAprovados" name="concursosAprovados" rows="4" placeholder="Liste os concursos em que foi aprovado" required></textarea>
+            </div>
+            <div class="field field-full">
+              <label for="imagem">Imagem</label>
+              <input id="imagem" name="imagem" type="file" accept="image/*">
+            </div>
+          </div>
+          <button id="submitBtn" type="submit" class="button">Enviar</button>
+        </form>
+        <div id="message" class="message" aria-live="polite"></div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span>apovadosApp</span>
+    </footer>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
