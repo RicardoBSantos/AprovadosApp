@@ -106,7 +106,18 @@ AprovadosApp/
 - Dependências e versões estão definidas no [pom.xml](file:///c:\Users\Ricardo Filho\Documents\trae_projects\AprovadosApp\pom.xml).
  - Para parar a aplicação: use `Ctrl+C` no terminal onde está rodando.
  - Possíveis erros comuns e soluções:
+
+ ## Observação importante
+
+O frontend está hospedado no Cloudflare para demonstração visual.
+
+Para testes completos da aplicação (envio de formulário e persistência),
+é necessário rodar o backend localmente, pois o banco de dados (H2)
+e a API estão configurados para execução local.
+
    - Porta 8080 em uso: altere a porta com `--server.port=8081` ou libere a porta.
    - Console H2 não conecta: verifique a `JDBC URL` e se a aplicação está rodando.
    - `mvn` não encontrado: instale o Maven 3.9+ e adicione ao PATH.
    - Falha no upload: verifique limites de `spring.servlet.multipart.*` e permissões da pasta `uploads/`.
+
+   link do cloudflare: https://polished-waterfall-2c97.ricardinhofl68.workers.dev
